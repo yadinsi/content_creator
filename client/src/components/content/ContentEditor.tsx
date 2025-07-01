@@ -17,7 +17,12 @@ import {
   Accordion,
   AccordionSummary,
   AccordionDetails,
-  Container
+  Container,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  Autocomplete
 } from '@mui/material';
 import SendIcon from '@mui/icons-material/Send';
 import AssessmentIcon from '@mui/icons-material/Assessment';
@@ -25,7 +30,13 @@ import AutoFixHighIcon from '@mui/icons-material/AutoFixHigh';
 import ContentCopyIcon from '@mui/icons-material/ContentCopy';
 import WarningAmberIcon from '@mui/icons-material/WarningAmber';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import SaveIcon from '@mui/icons-material/Save';
 import { apiService } from '../../services/api';
+import { useDispatch, useSelector } from 'react-redux';
+import { saveContent, SavedContent } from '../../store/slices/contentSlice';
+import { RootState } from '../../store';
+
+const SOCIAL_PLATFORMS = ['Instagram', 'Twitter', 'LinkedIn', 'Facebook', 'TikTok'];
 
 const SYSTEM_PROMPT = `You are an expert Instagram content creator and content strategist. Your role is to:
 
@@ -120,6 +131,13 @@ export const ContentEditor = () => {
   // Copy notification state
   const [showCopyNotification, setShowCopyNotification] = useState(false);
 
+  // Save dialog states
+  const [saveDialogOpen, setSaveDialogOpen] = useState(false);
+  const [selectedPlatforms, setSelectedPlatforms] = useState<string[]>([]);
+  const [selectedCampaigns, setSelectedCampaigns] = useState<string[]>([]);
+  const dispatch = useDispatch();
+  const { campaigns } = useSelector((state: RootState) => state.content);
+
   const extractWarnings = (content: string): { cleanContent: string; warnings: Warning[] } => {
     const warningRegex = /\[WARNING:\s*([^\]]+)\](?:\s*Explanation:\s*([^[]+))?(?:\s*Assumption made:\s*([^[]+))?/g;
     const warnings: Warning[] = [];
@@ -211,6 +229,26 @@ Please improve this post based on the feedback while maintaining its core messag
     } catch (err) {
       console.error('Error copying text:', err);
     }
+  };
+
+  const handleSave = () => {
+    if (!output.trim()) return;
+
+    const newContent: SavedContent = {
+      id: Date.now().toString(),
+      content: output,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+      status: 'draft',
+      platforms: selectedPlatforms,
+      campaigns: selectedCampaigns,
+      score: score
+    };
+
+    dispatch(saveContent(newContent));
+    setSaveDialogOpen(false);
+    setSelectedPlatforms([]);
+    setSelectedCampaigns([]);
   };
 
   return (
@@ -432,16 +470,25 @@ Please improve this post based on the feedback while maintaining its core messag
                       Copy Post
                     </Button>
 
-                    {/* Score Button */}
+                    {/* Add Save Button next to the Score button */}
                     <Button
                       variant="contained"
-                      color="warning"
-                      startIcon={isScoring ? <CircularProgress size={20} color="inherit" /> : <AssessmentIcon />}
-                      onClick={() => handleScore(output)}
-                      disabled={isScoring}
-                      size="small"
+                      color="primary"
+                      onClick={() => setSaveDialogOpen(true)}
+                      disabled={!output.trim()}
+                      startIcon={<SaveIcon />}
                     >
-                      Analyze Content
+                      Save Content
+                    </Button>
+
+                    {/* Score Button */}
+                    <Button
+                      variant="outlined"
+                      onClick={() => handleScore(output)}
+                      disabled={!output.trim() || isScoring}
+                      startIcon={<AssessmentIcon />}
+                    >
+                      {isScoring ? 'Scoring...' : 'Score Content'}
                     </Button>
                   </Box>
 
@@ -516,6 +563,52 @@ Please improve this post based on the feedback while maintaining its core messag
             Post copied to clipboard!
           </Alert>
         </Snackbar>
+
+        {/* Save Dialog */}
+        <Dialog
+          open={saveDialogOpen}
+          onClose={() => setSaveDialogOpen(false)}
+          maxWidth="sm"
+          fullWidth
+        >
+          <DialogTitle>Save Content</DialogTitle>
+          <DialogContent>
+            <Box sx={{ mt: 2 }}>
+              <Typography variant="subtitle1" gutterBottom>
+                Select Platforms
+              </Typography>
+              <Autocomplete
+                multiple
+                options={SOCIAL_PLATFORMS}
+                value={selectedPlatforms}
+                onChange={(_, newValue) => setSelectedPlatforms(newValue)}
+                renderInput={(params) => (
+                  <TextField {...params} variant="outlined" placeholder="Select platforms" />
+                )}
+                sx={{ mb: 3 }}
+              />
+
+              <Typography variant="subtitle1" gutterBottom>
+                Select Campaigns
+              </Typography>
+              <Autocomplete
+                multiple
+                options={campaigns}
+                value={selectedCampaigns}
+                onChange={(_, newValue) => setSelectedCampaigns(newValue)}
+                renderInput={(params) => (
+                  <TextField {...params} variant="outlined" placeholder="Select campaigns" />
+                )}
+              />
+            </Box>
+          </DialogContent>
+          <DialogActions>
+            <Button onClick={() => setSaveDialogOpen(false)}>Cancel</Button>
+            <Button onClick={handleSave} color="primary" variant="contained">
+              Save
+            </Button>
+          </DialogActions>
+        </Dialog>
       </Box>
     </Container>
   );

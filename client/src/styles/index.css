@@ -1,0 +1,45 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Override Material-UI styles */
+.MuiAccordion-root {
+  margin: 16px 0 !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.MuiAccordion-root:first-of-type {
+  margin-top: 0 !important;
+}
+
+.MuiAccordion-root:last-of-type {
+  margin-bottom: 0 !important;
+}
+
+.MuiAccordionSummary-root {
+  min-height: 64px !important;
+}
+
+.MuiAccordionDetails-root {
+  padding: 16px 24px 24px !important;
+} 

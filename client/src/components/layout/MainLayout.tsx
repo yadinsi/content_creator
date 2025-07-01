@@ -24,13 +24,20 @@ export const MainLayout = ({ children }: MainLayoutProps) => {
           <Button
             color="inherit"
             component={RouterLink}
+            to="/my-content"
+          >
+            My Content
+          </Button>
+          <Button
+            color="inherit"
+            component={RouterLink}
             to="/settings"
           >
             Settings
           </Button>
         </Toolbar>
       </AppBar>
-      <Box component="main">
+      <Box component="main" sx={{ p: 3 }}>
         {children}
       </Box>
     </Box>

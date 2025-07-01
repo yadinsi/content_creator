@@ -1,8 +1,9 @@
 import { configureStore } from '@reduxjs/toolkit';
+import contentReducer from './slices/contentSlice';
 
 export const store = configureStore({
   reducer: {
-    // Add reducers here
+    content: contentReducer,
   },
 });
 
