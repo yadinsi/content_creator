@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>קפריסין 2026 🇨🇾 יומהולדת 70 לאמא 🥳</title>
+<meta name="description" content="האתר הרשמי (והלא רציני) של טיול המשפחה לקפריסין — יומהולדת 70 לאמא">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇨🇾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&family=Heebo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sea:#00b4d8; --sea-deep:#0077b6; --sun:#ffb703; --sunset:#fb8500;
+  --hotpink:#f72585; --grape:#7209b7; --lime:#80ed99; --sand:#fff3e0;
+  --ink:#2b2140; --white:#ffffff;
+  --card-shadow:0 10px 30px rgba(43,33,64,.18);
+  --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Rubik','Heebo',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--sand);
+  overflow-x:hidden;
+  line-height:1.6;
+}
+img{max-width:100%}
+h1,h2,h3{font-weight:900;line-height:1.25}
+section{padding:56px 18px;position:relative}
+.wrap{max-width:900px;margin:0 auto}
+.section-title{
+  font-size:clamp(1.7rem,6vw,2.6rem);
+  text-align:center;margin-bottom:8px;
+  background:linear-gradient(90deg,var(--hotpink),var(--sunset),var(--sea-deep));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.section-sub{text-align:center;color:#6d5f8a;margin-bottom:32px;font-size:1.05rem}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;padding:70px 18px 90px;
+  background:linear-gradient(160deg,#f72585 0%,#fb8500 30%,#ffb703 50%,#00b4d8 78%,#0077b6 100%);
+  background-size:200% 200%;
+  animation:heroShift 12s ease-in-out infinite;
+  color:var(--white);
+  position:relative;overflow:hidden;
+}
+@keyframes heroShift{0%,100%{background-position:0% 0%}50%{background-position:100% 100%}}
+.hero .floaty{position:absolute;font-size:2.2rem;opacity:.85;animation:floaty 7s ease-in-out infinite;pointer-events:none;text-shadow:0 4px 12px rgba(0,0,0,.15)}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-26px) rotate(10deg)}}
+.hero h1{
+  font-size:clamp(2.1rem,9vw,4.2rem);
+  text-shadow:0 4px 20px rgba(0,0,0,.25);
+  margin-bottom:10px;
+  animation:popIn .8s cubic-bezier(.2,1.6,.4,1) both;
+  cursor:pointer;
+}
+.hero .hero-sub{
+  font-size:clamp(1.3rem,5.5vw,2.2rem);font-weight:900;
+  text-shadow:0 3px 14px rgba(0,0,0,.25);
+  animation:popIn .8s .15s cubic-bezier(.2,1.6,.4,1) both;
+}
+@keyframes popIn{from{transform:scale(.6) rotate(-4deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.countdown{
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  margin:34px 0 14px;
+}
+.cd-box{
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(8px);
+  border:2px solid rgba(255,255,255,.45);
+  border-radius:18px;
+  min-width:74px;padding:12px 8px;
+  box-shadow:0 8px 24px rgba(0,0,0,.15);
+}
+.cd-num{font-size:clamp(1.8rem,7vw,2.8rem);font-weight:900;font-variant-numeric:tabular-nums}
+.cd-label{font-size:.85rem;opacity:.92}
+.flight-note{font-size:1rem;opacity:.95;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.status-line{
+  margin-top:26px;
+  background:rgba(0,0,0,.28);
+  border-radius:999px;
+  padding:10px 22px;
+  font-size:1.05rem;font-weight:500;
+  transition:opacity .4s;
+  max-width:92vw;
+}
+.status-line.fade{opacity:0}
+.scroll-hint{position:absolute;bottom:16px;font-size:1.7rem;animation:bounce 1.6s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+
+/* ---------- WAVES ---------- */
+.wave{display:block;width:100%;height:60px;margin-top:-1px}
+
+/* ---------- VILLA ---------- */
+.villa{background:linear-gradient(180deg,#0077b6,#00b4d8)}
+.villa .section-title{background:linear-gradient(90deg,#fff,var(--sun));-webkit-background-clip:text;background-clip:text}
+.villa .section-sub{color:#d6f3ff}
+.villa-name{
+  text-align:center;font-size:clamp(2rem,8vw,3.4rem);font-weight:900;color:var(--white);
+  text-shadow:0 4px 18px rgba(0,0,0,.3);letter-spacing:.03em;
+  animation:shine 3s ease-in-out infinite;
+}
+@keyframes shine{0%,100%{filter:brightness(1)}50%{filter:brightness(1.25)}}
+.villa-address{text-align:center;color:#e6f7ff;margin:6px 0 26px;font-size:1.05rem}
+.villa-address a{color:var(--sun);font-weight:700}
+.wifi-card{
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--card-shadow);
+  padding:26px 20px;text-align:center;margin-bottom:22px;
+  border:4px dashed var(--hotpink);
+}
+.wifi-card h3{font-size:1.3rem;margin-bottom:6px}
+.wifi-net{font-size:1.1rem;color:#6d5f8a}
+.wifi-pass{
+  font-size:clamp(2rem,10vw,3.4rem);font-weight:900;letter-spacing:.04em;
+  direction:ltr;font-variant-numeric:tabular-nums;
+  background:linear-gradient(90deg,var(--grape),var(--hotpink));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin:8px 0;word-break:break-all;
+}
+.copy-btn{
+  border:0;border-radius:999px;padding:12px 30px;font-size:1.05rem;font-weight:700;
+  font-family:inherit;color:var(--white);cursor:pointer;
+  background:linear-gradient(90deg,var(--hotpink),var(--sunset));
+  box-shadow:0 6px 18px rgba(247,37,133,.4);
+  transition:transform .15s;
+}
+.copy-btn:active{transform:scale(.93)}
+.pay-banner{
+  background:linear-gradient(90deg,var(--sun),var(--sunset));
+  color:var(--ink);border-radius:var(--radius);
+  text-align:center;font-size:clamp(1.15rem,5vw,1.6rem);font-weight:900;
+  padding:20px 16px;margin-bottom:26px;
+  box-shadow:var(--card-shadow);
+  animation:wobble 4s ease-in-out infinite;
+}
+@keyframes wobble{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1.4deg)}}
+.commandments{
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--card-shadow);
+  padding:26px 22px;margin-bottom:26px;
+}
+.commandments h3{text-align:center;font-size:1.45rem;margin-bottom:16px}
+.commandments ol{list-style:none;counter-reset:law}
+.commandments li{
+  counter-increment:law;position:relative;padding:10px 46px 10px 4px;
+  border-bottom:1px dashed #e4d9f5;font-size:1.02rem;
+}
+.commandments li:last-child{border-bottom:0}
+.commandments li::before{
+  content:counter(law);
+  position:absolute;right:0;top:10px;
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,var(--grape),var(--hotpink));
+  color:var(--white);font-weight:900;
+  display:flex;align-items:center;justify-content:center;font-size:.95rem;
+}
+.rejected{background:rgba(255,255,255,.14);border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px)}
+.rejected h3{color:var(--white);text-align:center;font-size:1.3rem;margin-bottom:14px}
+.rejected-item{
+  background:rgba(255,255,255,.92);border-radius:14px;padding:12px 16px;margin-bottom:10px;
+  filter:grayscale(.5);
+}
+.rejected-item b{text-decoration:line-through;text-decoration-color:var(--hotpink);text-decoration-thickness:3px}
+.rejected-item span{display:block;font-size:.95rem;color:#6d5f8a}
+
+/* ---------- ACTIVITIES ---------- */
+.activities{background:linear-gradient(180deg,var(--sand),#ffe8cf)}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.tab-btn{
+  border:0;border-radius:999px;padding:10px 18px;font-family:inherit;font-size:1rem;font-weight:700;
+  background:var(--white);color:var(--ink);cursor:pointer;box-shadow:0 4px 12px rgba(43,33,64,.12);
+  transition:transform .15s,background .2s,color .2s;
+}
+.tab-btn.active{
+  background:linear-gradient(90deg,var(--sea-deep),var(--sea));color:var(--white);
+  transform:scale(1.07);
+}
+.tab-panel{display:none;animation:fadeUp .4s both}
+.tab-panel.active{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.tab-panel.active{grid-template-columns:1fr 1fr}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.act-card{
+  background:var(--white);border-radius:18px;padding:18px;box-shadow:var(--card-shadow);
+  border-right:6px solid var(--sea);
+  transition:transform .2s;
+}
+.act-card:hover{transform:translateY(-4px) rotate(-.5deg)}
+.act-card h4{font-size:1.15rem;margin-bottom:4px}
+.act-card p{font-size:.95rem;color:#5c5175;margin-bottom:10px}
+.map-link{
+  display:inline-block;font-size:.9rem;font-weight:700;color:var(--sea-deep);
+  background:#e3f6fd;border-radius:999px;padding:6px 14px;text-decoration:none;
+}
+.raviv-btn{
+  display:block;text-align:center;margin:28px auto 0;max-width:480px;
+  background:linear-gradient(90deg,var(--grape),var(--hotpink));
+  color:var(--white);font-size:1.15rem;font-weight:900;text-decoration:none;
+  border-radius:999px;padding:16px 28px;
+  box-shadow:0 8px 24px rgba(114,9,183,.4);
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+/* ---------- PEOPLE ---------- */
+.people{background:linear-gradient(180deg,#2b2140,#4a2a7a)}
+.people .section-title{background:linear-gradient(90deg,var(--sun),var(--hotpink));-webkit-background-clip:text;background-clip:text}
+.people .section-sub{color:#cbb8f0}
+.cards-grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:560px){.cards-grid{grid-template-columns:1fr 1fr}}
+.player-card{
+  border-radius:var(--radius);overflow:hidden;position:relative;
+  background:linear-gradient(160deg,#ffd166,#ffb703 45%,#fb8500);
+  box-shadow:0 12px 34px rgba(0,0,0,.35);
+  border:3px solid rgba(255,255,255,.6);
+  transition:transform .2s;
+}
+.player-card:hover{transform:translateY(-5px) rotate(.6deg)}
+.player-top{display:flex;align-items:center;gap:14px;padding:16px 16px 10px}
+.player-rating{
+  font-size:2.1rem;font-weight:900;color:var(--ink);line-height:1;
+  text-align:center;
+}
+.player-rating small{display:block;font-size:.65rem;font-weight:700;letter-spacing:.1em}
+.player-photo{
+  width:76px;height:76px;border-radius:50%;object-fit:cover;
+  border:3px solid var(--white);box-shadow:0 4px 12px rgba(0,0,0,.25);
+  background:#fff;
+}
+.player-emoji{
+  width:76px;height:76px;border-radius:50%;
+  background:rgba(255,255,255,.7);
+  display:flex;align-items:center;justify-content:center;font-size:2.4rem;
+  border:3px solid var(--white);box-shadow:0 4px 12px rgba(0,0,0,.25);
+}
+.player-id h3{font-size:1.35rem}
+.player-id .role{font-size:.9rem;font-weight:700;color:#7a4a00}
+.player-roast{
+  background:rgba(255,255,255,.85);margin:0 12px;border-radius:14px;
+  padding:12px 14px;font-size:.95rem;
+}
+.player-stats{padding:12px 16px 16px;display:grid;gap:6px}
+.stat-row{display:flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700}
+.stat-row .stat-label{flex:1}
+.stat-bar{flex:2;height:8px;border-radius:99px;background:rgba(255,255,255,.55);overflow:hidden}
+.stat-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--grape),var(--hotpink));width:0;transition:width 1s ease}
+.stat-num{width:26px;text-align:left;font-variant-numeric:tabular-nums}
+
+/* ---------- QUOTES ---------- */
+.quotes{background:#e5ddd5 url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c9bfb2' fill-opacity='.25'%3E%3Ccircle cx='20' cy='20' r='2'/%3E%3Ccircle cx='60' cy='60' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+.chat{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.bubble{
+  max-width:85%;border-radius:16px;padding:10px 14px;position:relative;
+  box-shadow:0 1px 2px rgba(0,0,0,.15);
+  animation:fadeUp .5s both;
+}
+.bubble.right{align-self:flex-start;background:#dcf8c6;border-top-right-radius:4px}
+.bubble.left{align-self:flex-end;background:var(--white);border-top-left-radius:4px}
+.bubble .author{font-size:.8rem;font-weight:900;color:var(--grape);margin-bottom:2px}
+.bubble .text{font-size:1.02rem}
+.bubble .meta{font-size:.68rem;color:#8a8a8a;text-align:left;margin-top:2px}
+.bubble .context{font-size:.85rem;color:#7c7c7c;margin-top:6px;border-top:1px dashed #d0d0d0;padding-top:5px}
+
+/* ---------- GALLERY ---------- */
+.gallery{background:linear-gradient(180deg,#ffe8cf,var(--sand))}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gallery-grid img{
+  width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;
+  box-shadow:0 6px 16px rgba(43,33,64,.2);
+  transition:transform .2s;
+}
+.gallery-grid img:hover{transform:scale(1.04) rotate(1deg)}
+.gallery-empty{
+  text-align:center;background:var(--white);border-radius:var(--radius);
+  padding:34px 20px;box-shadow:var(--card-shadow);font-size:1.05rem;color:#6d5f8a;
+}
+.gallery-empty .big{font-size:2.6rem;display:block;margin-bottom:8px}
+
+/* ---------- AUDIO ---------- */
+.audio-sec{background:linear-gradient(180deg,var(--sand),#f3e8ff)}
+.audio-list{display:flex;flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
+.audio-card{
+  background:var(--white);border-radius:18px;padding:16px;box-shadow:var(--card-shadow);
+  border-right:6px solid var(--grape);
+}
+.audio-card p{font-weight:700;margin-bottom:8px}
+.audio-card audio{width:100%}
+.audio-empty{
+  text-align:center;background:var(--white);border-radius:var(--radius);
+  padding:30px 20px;box-shadow:var(--card-shadow);color:#6d5f8a;
+}
+
+/* ---------- LOGISTICS ---------- */
+.logistics{background:linear-gradient(180deg,#f3e8ff,#e0f7ff)}
+.rides-table{
+  width:100%;border-collapse:collapse;background:var(--white);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--card-shadow);
+  margin-bottom:26px;font-size:.95rem;
+}
+.rides-table th{
+  background:linear-gradient(90deg,var(--sea-deep),var(--grape));
+  color:var(--white);padding:12px 10px;font-size:1rem;
+}
+.rides-table td{padding:12px 10px;border-bottom:1px solid #efe7fb;vertical-align:top}
+.rides-table tr:last-child td{border-bottom:0}
+.rides-table td:first-child{font-weight:900;white-space:nowrap}
+.logi-grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.logi-grid{grid-template-columns:1fr 1fr}}
+.logi-card{
+  background:var(--white);border-radius:18px;padding:18px;box-shadow:var(--card-shadow);
+  border-right:6px solid var(--sun);
+}
+.logi-card h4{font-size:1.1rem;margin-bottom:4px}
+.logi-card p{font-size:.95rem;color:#5c5175}
+
+/* ---------- PACKING ---------- */
+.packing{background:linear-gradient(180deg,#e0f7ff,#dcfce7)}
+.packing-note{
+  background:#fff8e1;border:2px dashed var(--sunset);border-radius:16px;
+  padding:14px 18px;margin-bottom:20px;font-size:.98rem;max-width:640px;
+  margin-left:auto;margin-right:auto;
+}
+.pack-list{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.pack-item{
+  display:flex;align-items:center;gap:12px;background:var(--white);
+  border-radius:14px;padding:12px 16px;box-shadow:0 3px 10px rgba(43,33,64,.1);
+  cursor:pointer;transition:transform .15s,opacity .2s;font-size:1rem;
+  user-select:none;
+}
+.pack-item:active{transform:scale(.98)}
+.pack-item input{width:22px;height:22px;accent-color:var(--hotpink);flex-shrink:0;cursor:pointer}
+.pack-item.done{opacity:.55}
+.pack-item.done .pack-text{text-decoration:line-through}
+.pack-progress{
+  max-width:640px;margin:0 auto 18px;background:var(--white);border-radius:999px;
+  height:20px;box-shadow:inset 0 2px 6px rgba(0,0,0,.12);overflow:hidden;position:relative;
+}
+.pack-progress-fill{
+  height:100%;width:0;border-radius:999px;
+  background:linear-gradient(90deg,var(--lime),var(--sea));transition:width .4s;
+}
+.pack-progress-label{text-align:center;font-size:.9rem;font-weight:700;margin-bottom:24px;color:#4a7a5a}
+
+/* ---------- FOOTER ---------- */
+footer{
+  background:linear-gradient(160deg,#2b2140,#7209b7 70%,#f72585);
+  color:var(--white);text-align:center;padding:60px 18px 70px;
+}
+footer .credit{font-size:1rem;opacity:.92;max-width:520px;margin:0 auto 26px}
+.party-btn{
+  border:0;border-radius:999px;padding:18px 44px;font-family:inherit;
+  font-size:1.4rem;font-weight:900;color:var(--ink);cursor:pointer;
+  background:linear-gradient(90deg,var(--sun),var(--lime));
+  box-shadow:0 10px 30px rgba(255,183,3,.45);
+  transition:transform .15s;
+  animation:pulse 2s infinite;
+}
+.party-btn:active{transform:scale(.9)}
+footer .tiny{margin-top:26px;font-size:.8rem;opacity:.6}
+
+#confetti-canvas{position:fixed;inset:0;pointer-events:none;z-index:9999}
+.toast{
+  position:fixed;bottom:24px;right:50%;transform:translateX(50%) translateY(80px);
+  background:var(--ink);color:var(--white);border-radius:999px;padding:12px 26px;
+  font-weight:700;z-index:10000;transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.toast.show{transform:translateX(50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<canvas id="confetti-canvas"></canvas>
+<div class="toast" id="toast">הועתק! 📋</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <span class="floaty" style="top:8%;right:8%;animation-delay:0s">🍉</span>
+  <span class="floaty" style="top:14%;left:10%;animation-delay:1.2s">🏖️</span>
+  <span class="floaty" style="top:38%;right:4%;animation-delay:2.1s">🍦</span>
+  <span class="floaty" style="bottom:22%;left:6%;animation-delay:.6s">🎈</span>
+  <span class="floaty" style="bottom:12%;right:14%;animation-delay:1.8s">🥂</span>
+  <span class="floaty" style="top:60%;left:14%;animation-delay:2.6s">🦩</span>
+  <h1 id="hero-title">קפריסין 2026 🇨🇾</h1>
+  <div class="hero-sub">יומהולדת 70 לאמא 🥳</div>
+  <div class="countdown" id="countdown" aria-live="polite">
+    <div class="cd-box"><div class="cd-num" id="cd-days">--</div><div class="cd-label">ימים</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-hours">--</div><div class="cd-label">שעות</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-mins">--</div><div class="cd-label">דקות</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-secs">--</div><div class="cd-label">שניות</div></div>
+  </div>
+  <div class="flight-note" id="flight-note"></div>
+  <div class="status-line" id="status-line">סטטוס: טוען שטויות... ⏳</div>
+  <div class="scroll-hint">👇</div>
+</header>
+
+<!-- ============ VILLA ============ -->
+<section class="villa" id="villa">
+  <div class="wrap">
+    <h2 class="section-title">הבית שלנו לשבוע 🏡</h2>
+    <p class="section-sub">לב האתר. לב הטיול. יש בריכה.</p>
+    <div class="villa-name" id="villa-name"></div>
+    <p class="villa-address"><span id="villa-address"></span><br><a id="villa-map" href="#" target="_blank" rel="noopener">📍 פתחו במפות</a></p>
+
+    <div class="wifi-card">
+      <h3>📶 הוויפי, בענק, שאף אחד לא ישאל שוב</h3>
+      <div class="wifi-net">רשת: <b id="wifi-net"></b></div>
+      <div class="wifi-pass" id="wifi-pass"></div>
+      <button class="copy-btn" id="wifi-copy">📋 העתקת הסיסמה</button>
+    </div>
+
+    <div class="pay-banner" id="pay-banner"></div>
+
+    <div class="commandments">
+      <h3 id="commandments-title"></h3>
+      <ol id="commandments-list"></ol>
+    </div>
+
+    <div class="rejected">
+      <h3 id="rejected-title"></h3>
+      <div id="rejected-list"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACTIVITIES ============ -->
+<section class="activities" id="activities">
+  <div class="wrap">
+    <h2 class="section-title" id="act-title"></h2>
+    <p class="section-sub" id="act-sub"></p>
+    <div class="tabs" id="act-tabs" role="tablist"></div>
+    <div id="act-panels"></div>
+    <a class="raviv-btn" id="raviv-btn" href="#" target="_blank" rel="noopener"></a>
+  </div>
+</section>
+
+<!-- ============ PEOPLE ============ -->
+<section class="people" id="people">
+  <div class="wrap">
+    <h2 class="section-title" id="people-title"></h2>
+    <p class="section-sub" id="people-sub"></p>
+    <div class="cards-grid" id="people-grid"></div>
+  </div>
+</section>
+
+<!-- ============ QUOTES ============ -->
+<section class="quotes" id="quotes">
+  <div class="wrap">
+    <h2 class="section-title" id="quotes-title"></h2>
+    <p class="section-sub" id="quotes-sub"></p>
+    <div class="chat" id="chat"></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <h2 class="section-title">האלבום המשפחתי 📸</h2>
+    <p class="section-sub">כל תמונה שתיזרק לתיקיית images תופיע כאן. בלי עריכה. בלי רחמים.</p>
+    <div class="gallery-grid" id="gallery-grid"></div>
+    <div class="gallery-empty" id="gallery-empty" hidden>
+      <span class="big">📷🌵</span>
+      עדיין אין תמונות... בדיוק כמו הסיכוי של ידין להיכנס ללאונג'.<br>
+      זרקו קבצים לתיקיית <b dir="ltr">images/</b> והם יופיעו כאן.
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUDIO ============ -->
+<section class="audio-sec" id="audio">
+  <div class="wrap">
+    <h2 class="section-title">ההודעות הקוליות 🎤</h2>
+    <p class="section-sub">7 הודעות קוליות נשלחו לקבוצה. אף אחד לא שמע את כולן. עד עכשיו.</p>
+    <div class="audio-list" id="audio-list"></div>
+    <div class="audio-empty" id="audio-empty" hidden>
+      🎤 ההודעות הקוליות עדיין בדרך... כמו מעוז לשדה התעופה.<br>
+      זרקו קבצים לתיקיית <b dir="ltr">audio/</b> והם יתנגנו כאן.
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOGISTICS ============ -->
+<section class="logistics" id="logistics">
+  <div class="wrap">
+    <h2 class="section-title">לוגיסטיקה 🧳</h2>
+    <p class="section-sub">כל מה שצריך לדעת, ועוד קצת דברים שלא</p>
+    <table class="rides-table">
+      <thead><tr><th>מי</th><th>איך</th><th>הערות</th></tr></thead>
+      <tbody id="rides-body"></tbody>
+    </table>
+    <div class="logi-grid" id="logi-grid"></div>
+  </div>
+</section>
+
+<!-- ============ PACKING ============ -->
+<section class="packing" id="packing">
+  <div class="wrap">
+    <h2 class="section-title">רשימת ציוד ✅</h2>
+    <p class="section-sub">סמנו מה ארזתם. האתר זוכר. בניגוד אליכם.</p>
+    <div class="packing-note" id="packing-note"></div>
+    <div class="pack-progress"><div class="pack-progress-fill" id="pack-fill"></div></div>
+    <div class="pack-progress-label" id="pack-label"></div>
+    <div class="pack-list" id="pack-list"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <p class="credit" id="footer-credit"></p>
+  <button class="party-btn" id="party-btn"></button>
+  <p class="tiny">🇨🇾 עשוי עם המון אהבה, קצת ציניות, ואפס תיאום עם המצולמים</p>
+</footer>
+
+<!-- ============ FALLBACK DATA (used when data/*.json can't be fetched, e.g. file://) ============ -->
+<script type="application/json" id="fb-trip">
+{"trip":{"title":"קפריסין 2026 🇨🇾","subtitle":"יומהולדת 70 לאמא 🥳","takeoff":"2026-07-14T10:30:00+03:00","flight_note":"המראה: 14 ביולי 2026, 10:30 ✈️ (כן שיר, טרמינל 3)","weather":"32°C ☀️ שמש כל השבוע. גם מחר. גם מחרתיים. זה קפריסין ביולי.","statuses":["סטטוס: מעוז מוחק הודעה 🫥","סטטוס: ידין מחפש את הפינוקים ✈️","סטטוס: שיר שואלת איזה טרמינל ❓","סטטוס: רביב מוסיף עוד מקום לרשימה 📍","סטטוס: אלעד מתדלק את הקטנוע 🛵","סטטוס: נועה מקליטה הודעה קולית של 43 שניות 🎙️","סטטוס: ניצן קוראת ולא מגיבה 🤫","סטטוס: גולן ישן 😴","סטטוס: ידין מכין רשמץ 🥪","סטטוס: אמא שואלת אם כולם אכלו 🍽️","סטטוס: אבא בודק כמה זה עלה 💳","סטטוס: בובה מדביקה פערים בקבוצה 💅"]},"villa":{"name":"BLACK DIAMOND 2 (210) 💎","address":"Protaras Cape Greko Avenue 212, 5295 Paralimni 🏖️","map_link":"https://maps.google.com/?q=Cape+Greko+Avenue+212+Paralimni+Cyprus","wifi":{"network":"TsiolakkiHome","password":"99484858"},"payment_note":"אמא ואבא משלמים - להיכרותכם 🙏","commandments_title":"עשרת הדיברות של הוילה 📜","commandments":["לא תשאיר את המזגן דולק כשאתה בבריכה ❄️","לא תיקח את המגבת של אחיך. יש לך שם על המגבת. 🏷️","כבד את אמא ואת אבא — הם משלמים 💳","לא תרעש אחרי 23:00. חוץ מבערב של היומולדת. אז מותר הכל. 🎉","מי שמלכלך — מנקה. מי שמבשל — מלך. 👨‍🍳","לא תחנה את הקטנוע בסלון, אלעד 🛵","זכור את יום הבריכה לקדשו 🏊","לא תמחק הודעות בקבוצת הוילה (מעוז.) 🫥","לא תשאל \"מה הקוד לוויפי\" — הוא באתר הזה בגודל של שלט חוצות 📶","לא תחמוד את החדר עם המרפסת — הוא של אמא. סוף דיון. 👑"],"rejected_villas_title":"וילות שלא זכו 🪦","rejected_villas":[{"name":"WHITE PEARL 7","reason":"הבריכה הייתה בגודל של ג'קוזי. לשמונה אנשים. לא."},{"name":"SUNSET DREAMS","reason":"14 מדרגות בלי מעקה. אבא הצביע נגד ברגליים. תרתי משמע."},{"name":"BLUE LAGOON VILLA","reason":"מישהו קרא ביקורת עם המילה \"ג'וקים\". נועה הפעילה וטו ביטחוני."}]},"logistics":{"rides_title":"מי מגיע לשדה ואיך 🚦","rides":[{"who":"אמא ואבא 👑","how":"מונית ספיישל 🚕","note":"הם משלמים. מפתיע."},{"who":"ידין וניצן","how":"מגיעים 4 שעות לפני הטיסה ✈️","note":"הטרקלין לא יפתח את עצמו. ניצן שותקת."},{"who":"אלעד","how":"קטנוע + שאטל VIP 🛵","note":"מחניון 15 לטרמינל. מקומות אחרונים!"},{"who":"מעוז, מור וגולן","how":"טויוטה 🚗","note":"גולן רשום בטויוטה. נגלה שנייה."},{"who":"רביב, שיר והילי","how":"רכב 🚙","note":"הילי ארוזה כבר שבוע. הדרכון בפה."},{"who":"נועה","how":"מגיעה עם הסטרימרים 🎊","note":"אמרה 'מאוחר'. התכוונה 'מוקדם'. תתייצבו."},{"who":"שיר (בובה)","how":"טיסה נפרדת ברביעי בערב 💅","note":"איחור אופנתי. נכנסת חזק."}],"items":[{"emoji":"🏥","title":"ביטוח נסיעות","text":"כל אחד עושה לעצמו. רביב סגר ב-13 דולר והפך לאגדה. כן, גם אתה צריך. לא, זה לא כלול בכרטיס."},{"emoji":"📱","title":"E-SIM","text":"רביב המליץ: מורידים אפליקציה, קונים חבילה, מפעילים בנחיתה. מי שנשאר בלי אינטרנט — שיהנה מהנוף."},{"emoji":"🔌","title":"מתאם UK","text":"בקפריסין השקעים בריטיים (3 פינים). בלי מתאם — הטלפון שלכם יהיה מגנט למקרר. לידין יש 2 ספייר. גיבור העם."},{"emoji":"☀️","title":"מזג אוויר","text":"32°C שמש כל השבוע. תחזית מפורטת: חם. חם. חם. חם. חם. חם. חם."},{"emoji":"🎖️","title":"הטיפ הביטחוני של נועה","text":"לא לקחת תיקים צבאיים עם כדורים שנשכחו! זה מסמן אתכם לתשאול בביטחון. הגעתם לחופשה, לא למילואים."},{"emoji":"🛋️","title":"מלחמת הטרקלין של ידין","text":"ידין מנהל מלחמת חורמה לבזבז 4 פינוקי MAX על כניסה לטרקלין. הוא בדק. הוא התקשר. הוא ערער. עדכונים בהמשך. 🍿"}]},"packing_list":{"note":"⚠️ גילוי נאות: הרשימה הזאת נכתבה על ידי בינה מלאכותית. אלעד נתפס. הוא מתנצל (הבינה המלאכותית ניסחה גם את ההתנצלות).","items":["דרכון בתוקף (לבדוק עכשיו. עכשיו!) 🛂","בגדי ים ×3 לפחות 👙","קרם הגנה 50 (השמש הקפריסאית לא סופרת אתכם) 🧴","כובע ומשקפי שמש 🕶️","מתאם UK לשקע 🔌","מטען נייד (פאוורבנק) 🔋","כפכפים לבריכה 🩴","תרופות אישיות + אקמול לכל הקבוצה 💊","בגד יפה אחד לערב היומולדת של אמא ✨","מתנה לאמא (מי ששכח — יש דיוטי פרי) 🎁","רמקול בלוטות' (אחד! לא צריך ארבעה) 🔊","משחק קלפים / שש-בש 🎲","תיק לא צבאי (ראו הטיפ של נועה) 🎒","מצב רוח של חופשה 😎"]},"footer":{"credit":"נוצר באהבה (ובנקמה) מתוך 130 הודעות ווצאפ, 4 הודעות שנמחקו ו-7 הודעות קוליות 💚","button":"יאללה קפריסין 🎉"}}
+</script>
+<script type="application/json" id="fb-people">
+{"title":"נבחרת קפריסין 2026 ⚽","subtitle":"13 שחקנים. כרטיסים רשמיים. הדירוגים סופיים ואין ערעורים.","people":[{"name":"אמא","emoji":"👑","role":"כלת השמחה","roast":"חוגגת 70 והיא היחידה שלא צריכה להתעסק עם ביטוחים, מתאמים ופינוקי טרקלין. היא ואבא משלמים על הוילה - להיכרותכם.","rating":99,"stats":[{"label":"פטור מלוגיסטיקה","value":100},{"label":"דאגה שכולם אכלו","value":99},{"label":"שנות ניסיון","value":70}],"photo":"images/mom.jpg"},{"name":"אבא","emoji":"💳","role":"הספונסר השקט","roast":"מקבל סטרימר צמוד לחדר כי נועה דואגת. משלם על הכל ושותק. אגדה.","rating":97,"stats":[{"label":"שליפת אשראי","value":97},{"label":"שתיקה רועמת","value":99},{"label":"מילים לדקה","value":3}],"photo":"images/dad.jpg"},{"name":"מעוז","emoji":"🫥","role":"המנכ\"ל","roast":"סוגר וילות, שולח שערי המרה, מסכם הגעות לשדה, מוחק הודעות בקצב מסחרי. פתחו איתו קבוצת ווצאפ נפרדת רק בשביל הוילה - כמובן.","rating":95,"stats":[{"label":"ניהול קבוצות ווצאפ","value":98},{"label":"מהירות מחיקה","value":99},{"label":"שערי המרה בשליפה","value":94}],"photo":"images/maoz.jpg"},{"name":"אלעד","emoji":"🛵","role":"האח היקר - תרתי משמע (Elad Exepensive Brother)","roast":"פתח את הקבוצה, קרא לעצמו Exepensive עם שגיאת כתיב, מגיע לשדה בקטנוע ומפעיל שירות שאטל VIP מחניון 15 לטרמינל. שלח רשימת ציוד ש-AI כתב לו וחשב שאף אחד לא ישים לב.","rating":89,"stats":[{"label":"שאטל VIP מחניון 15","value":93},{"label":"איות באנגלית","value":8},{"label":"כתיבה עצמאית","value":12}],"photo":"images/elad.jpg"},{"name":"מור","emoji":"🕵️‍♀️","role":"אשת המנכ\"ל ואמא של גולן","roast":"אשתו של מעוז ואמא של גולן. מנהלת את המנהל. צורפה לקבוצה על ידי אלעד ומאז בעיקר עוקבת - יודעת הכל, אומרת מעט.","rating":92,"stats":[{"label":"יודעת הכל","value":98},{"label":"ניהול המנכ\"ל","value":96},{"label":"הודעות בקבוצה","value":15}],"photo":"images/mor.jpg"},{"name":"נועה","emoji":"🎖️","role":"קצינת הבטיחות (Noa Sis)","roast":"אחראית על: אזהרות כדורים במזוודות מהצבא, סטרימרים לאבא, והודעות קוליות של 43 שניות. אמרה 'מאוחר' כשהתכוונה 'מוקדם' ומאשימה את כולם.","rating":93,"stats":[{"label":"אזהרות בטיחות","value":98},{"label":"אורך הודעה קולית (שניות)","value":43},{"label":"הבחנה בין מוקדם למאוחר","value":20}],"photo":"images/noa.jpg"},{"name":"רביב","emoji":"🗺️","role":"סוכן הנסיעות","roast":"שלח 3 וילות, רשימת מפות עם 11 מקומות, המליץ על E-SIM וסגר ביטוח ב-13 דולר. עשה צ'ק אין ראשון - שורה 5 - ודאג לעדכן את כולם. תותח על.","rating":96,"stats":[{"label":"צ'ק אין ראשון (שורה 5)","value":100},{"label":"ביטוח ב-13 דולר","value":99},{"label":"מקומות ברשימת המפות","value":11}],"photo":"images/raviv.jpg"},{"name":"שיר (מזרחי)","emoji":"❓","role":"שאלת השאלות","roast":"בת הזוג של רביב ואמא של הילי. אחרי סיכום מפורט של מעוז על ההגעה לשדה, חניון 15, נגלות וקטנועים - שאלה 'איזה טרמינל?'. גם החליפה את תמונת הקבוצה. אייקונית.","rating":90,"stats":[{"label":"שאלות אייקוניות","value":99},{"label":"עיצוב תמונת קבוצה","value":95},{"label":"קריאת סיכומים של מעוז","value":12}],"photo":"images/shir-mizrahi.jpg"},{"name":"הילי","emoji":"🍼","role":"המוכנה ביותר","roast":"הבת של רביב ושיר, והיחידה שהייתה ארוזה ומוכנה שבוע לפני כולם - עם דרכון ביד (ובפה). חוגגת 5 חודשים יום אחרי הטיול, אז קפריסין זה בעצם המסיבה שלה.","rating":100,"stats":[{"label":"מוכנות לטיסה","value":100},{"label":"דרכון בפה","value":97},{"label":"חודשים בחיים","value":5}],"photo":"images/hili.jpg"},{"name":"ניצן","emoji":"👰‍♀️","role":"הכלה הטרייה (Red Hair)","roast":"הכלה הטרייה של ידין. אפס הודעות בקבוצה מאז שנוצרה - שיא עולמי במשפחה הזאת. צופה בבלגן מהצד בשקט של מקצוענית. קרם הגנה - חובה כפולה.","rating":94,"stats":[{"label":"שקט מקצועי","value":99},{"label":"הודעות בקבוצה","value":0},{"label":"עמידות ג'ינג'ית לשמש","value":12}],"photo":"images/nitzan.jpg"},{"name":"ידין","emoji":"💻","role":"איש הפינוקים","roast":"מביא 2 מחשבים לחופשה של 4 לילות ('אחד עבודה ואחד אישי למקרה שנתקע'). מנהל מלחמת חורמה לבזבז 4 פינוקי MAX על טרקלין. שאל 'מישהו הכין רשמץ?' והמציא מילה חדשה. מביא 2 מתאמים ספייר - גיבור העם.","rating":91,"stats":[{"label":"ציד פינוקי MAX","value":98},{"label":"המצאת המילה 'רשמץ'","value":95},{"label":"מחשבים בתיק","value":2}],"photo":"images/yadin.jpg"},{"name":"גולן","emoji":"👶","role":"המסיבה האמיתית","roast":"הבן של מעוז ומור, חוגג בקפריסין 3 חודשים שלמים לחייו. הישג מרשים. רשום בטויוטה, נגלה שנייה, ישן את רוב האירוע.","rating":100,"stats":[{"label":"שינה באירועים","value":99},{"label":"רישום בטויוטה","value":100},{"label":"חודשים בחיים","value":3}],"photo":"images/golan.jpg"},{"name":"שיר (בובה)","emoji":"💅","role":"האיחור האופנתי","roast":"כלתו של אלעד. 'כולם באים חוץ מבובה?' - ובסוף באה, רק ברביעי בערב, באיחור אופנתי. צורפה לקבוצה יומיים לפני הטיסה ועדיין מדביקה פערים. נכנסת חזק.","rating":87,"stats":[{"label":"איחור אופנתי","value":99},{"label":"כניסה חזקה","value":96},{"label":"ותק בקבוצה (ימים)","value":2}],"photo":"images/shir-buba.jpg"}]}
+</script>
+<script type="application/json" id="fb-quotes">
+{"title":"ציטוטים מהקבוצה 💬","subtitle":"130 הודעות. אלה החשובות באמת.","quotes":[{"text":"רגע, איזה טרמינל?","author":"שיר (מזרחי)","context":"נשאל מיד אחרי סיכום מפורט של מעוז על חניון 15, נגלות וקטנועים. אייקונית.","side":"left"},{"text":"ההודעה נמחקה","author":"מעוז","context":"פעם רביעית השבוע. שיא אישי.","side":"right"},{"text":"מישהו הכין רשמץ?","author":"ידין","context":"אף אחד לא יודע מה זה רשמץ. גם ידין לא. המילון בבדיקה.","side":"left"},{"text":"כולם באים חוץ מבובה?","author":"הקבוצה","context":"בובה באה. ברביעי בערב. איחור אופנתי.","side":"right"},{"text":"מפעיל שאטל VIP מחניון 15 לטרמינל, מי נרשם?","author":"אלעד","context":"יש קסדה אחת. הביקוש גבוה מההיצע.","side":"left"},{"text":"אל תיקחו תיקים צבאיים לשדה, יעכבו אתכם בביטחון!!","author":"נועה","context":"הטיפ הביטחוני הרשמי של הטיול. אחר כך שלחה הודעה קולית של 43 שניות באותו נושא.","side":"right"},{"text":"מגיעה לי כניסה לטרקלין. בדקתי. התקשרתי. יש לי צילומי מסך.","author":"ידין","context":"4 פינוקי MAX על הכף. הסאגה נמשכת.","side":"left"},{"text":"עשיתי צ'ק אין, שורה 5. ביטוח סגרתי ב-13 דולר","author":"רביב","context":"נשלח כשכולם עוד התלבטו אם לפתוח את האפליקציה. תותח על.","side":"right"},{"text":"מי כתב את רשימת הציוד הזאת, רובוט?","author":"הקבוצה","context":"כן. אלעד נתפס. ראו סעיף רשימת הציוד.","side":"left"},{"text":"","author":"ניצן","context":"כל ההודעות של ניצן מאז שהקבוצה נוצרה, מרוכזות במקום אחד.","side":"right"},{"text":"כולם אכלו? יש לי סנדוויצ'ים אם מישהו רעב","author":"אמא","context":"נשלח ב-06:40 בבוקר. הטיסה למחרת.","side":"left"},{"text":"🎂🎉🥳❤️🇨🇾✈️☀️🏖️","author":"אמא","context":"אמא גילתה את מקלדת האימוג'ים. אין דרך חזרה.","side":"right"}]}
+</script>
+<script type="application/json" id="fb-activities">
+{"title":"מה עושים בקפריסין 🤸","subtitle":"נבחר בקפידה על ידי רביב (וה-47 סיכות שלו)","raviv_maps_url":"https://maps.google.com/?q=Protaras+Cyprus+attractions","raviv_maps_label":"🗺️ הרשימה המלאה של רביב ב-Google Maps","categories":[{"id":"nature","title":"טבע","emoji":"🌿","items":[{"name":"קייפ גרקו","desc":"שמורת טבע עם צוקים ונוף שגורם לכולם להגיד \"וואו\" ואז לריב על תמונה","map":"https://maps.google.com/?q=Cape+Greco+National+Park"},{"name":"מערות הים באיה נאפה","desc":"מערות מהממות. אבא, לא חייבים לרדת עד למטה.","map":"https://maps.google.com/?q=Sea+Caves+Ayia+Napa"},{"name":"גשר האוהבים","desc":"קשת סלע בים. נקודת התמונה הרשמית של הטיול 📸","map":"https://maps.google.com/?q=Love+Bridge+Ayia+Napa"},{"name":"הלגונה הכחולה","desc":"שייט ללגונה עם מים בצבע שלא קיים בטבע. להביא קרם הגנה, ידין.","map":"https://maps.google.com/?q=Blue+Lagoon+Cape+Greco"}]},{"id":"beaches","title":"חופים","emoji":"🏖️","items":[{"name":"פיג טרי ביי","desc":"החוף הכי מפורסם בפרוטארס. מים שקופים, חול לבן, ומקום לשלוח לאמא תמונות ממנו","map":"https://maps.google.com/?q=Fig+Tree+Bay+Protaras"},{"name":"קונוס ביי","desc":"מפרץ קטן ושקט. שקט. נועה, בלי משרוקית.","map":"https://maps.google.com/?q=Konnos+Bay"},{"name":"ניסי ביץ'","desc":"החוף התוסס של איה נאפה. מוזיקה, אקשן, וצעירים שגורמים לנו להרגיש בני 70 (מזל טוב אמא!)","map":"https://maps.google.com/?q=Nissi+Beach+Ayia+Napa"},{"name":"חוף פרוטארס המרכזי","desc":"5 דקות מהוילה. הבחירה של מי שמתעורר ב-11:00 (מעוז)","map":"https://maps.google.com/?q=Protaras+Beach"}]},{"id":"experiences","title":"חוויות","emoji":"🎢","items":[{"name":"שייט שקיעה מפרוטארס","desc":"שייט ערב עם שקיעה. רומנטי לאמא ואבא, אינסטגרם לכל השאר","map":"https://maps.google.com/?q=Protaras+harbour+boat+trips"},{"name":"ווטרוורלד איה נאפה","desc":"פארק מים ענק בסגנון יווני. אלעד כבר בחר מגלשות. יש לו טבלה.","map":"https://maps.google.com/?q=WaterWorld+Waterpark+Ayia+Napa"},{"name":"טיילת פרוטארס בערב","desc":"גלידה, חנויות, ואוויר ים. הליכה קלה — אושר על ידי ועדת הברכיים של אבא","map":"https://maps.google.com/?q=Protaras+promenade"},{"name":"מנזר איה נאפה","desc":"קצת תרבות בין בריכה לבריכה. חינם! (אבא כבר אישר)","map":"https://maps.google.com/?q=Ayia+Napa+Monastery"}]},{"id":"restaurants","title":"מסעדות","emoji":"🍽️","items":[{"name":"טברנה יוונית בפרוטארס","desc":"מזה (מנות קטנות בלי סוף) לכבוד יום ההולדת. אמא לא נוגעת בארנק — ראו סעיף \"מי משלם\"","map":"https://maps.google.com/?q=greek+tavern+Protaras"},{"name":"מסעדות דגים בנמל","desc":"דג טרי מול הים. רביב כבר קרא 200 ביקורות וסימן שתיים","map":"https://maps.google.com/?q=fish+restaurant+Protaras+harbour"},{"name":"האלומי בכל מקום","desc":"הגבינה הלאומית של קפריסין. חובה לפחות פעם ביום. זה החוק.","map":"https://maps.google.com/?q=restaurants+Protaras"},{"name":"בראנץ' על הטיילת","desc":"לבוקר שאחרי ערב היומולדת. יהיה צורך.","map":"https://maps.google.com/?q=breakfast+brunch+Protaras"}]},{"id":"supermarkets","title":"סופרמרקטים","emoji":"🛒","items":[{"name":"Lidl פרלימני","desc":"הקניה הגדולה של תחילת השבוע. רביב הכין רשימה. כמובן שרביב הכין רשימה.","map":"https://maps.google.com/?q=Lidl+Paralimni"},{"name":"Metro Supermarket","desc":"הכי קרוב לוילה. להשלמות של \"שכחנו חלב\" (כל יום)","map":"https://maps.google.com/?q=Metro+supermarket+Protaras"},{"name":"Papantoniou","desc":"רשת מקומית טובה. הגיבוי של רביב למקרה שהראשון מאכזב","map":"https://maps.google.com/?q=Papantoniou+supermarket+Paralimni"},{"name":"קיוסק החוף","desc":"ארטיקים במחירי יוקרה. אבא ישלם וגם יעיר על זה.","map":"https://maps.google.com/?q=Protaras+beach+kiosk"}]}]}
+</script>
+
+<script>
+/* ================= data loading ================= */
+async function loadData(name, fallbackId){
+  try{
+    const res = await fetch('data/' + name + '.json', {cache:'no-cache'});
+    if(!res.ok) throw new Error(res.status);
+    return await res.json();
+  }catch(e){
+    return JSON.parse(document.getElementById(fallbackId).textContent);
+  }
+}
+
+/* ================= confetti (self-contained) ================= */
+const confettiCanvas = document.getElementById('confetti-canvas');
+const cctx = confettiCanvas.getContext('2d');
+let confettiParticles = [];
+function resizeConfetti(){confettiCanvas.width = innerWidth; confettiCanvas.height = innerHeight;}
+addEventListener('resize', resizeConfetti); resizeConfetti();
+const CONF_COLORS = ['#f72585','#7209b7','#00b4d8','#ffb703','#fb8500','#80ed99','#ffffff'];
+function burstConfetti(x, y, count){
+  for(let i=0;i<count;i++){
+    confettiParticles.push({
+      x, y,
+      vx:(Math.random()-.5)*14,
+      vy:Math.random()*-14-4,
+      size:Math.random()*8+4,
+      color:CONF_COLORS[Math.floor(Math.random()*CONF_COLORS.length)],
+      rot:Math.random()*Math.PI*2,
+      vrot:(Math.random()-.5)*.3,
+      life:1
+    });
+  }
+}
+function tickConfetti(){
+  cctx.clearRect(0,0,confettiCanvas.width,confettiCanvas.height);
+  confettiParticles = confettiParticles.filter(p=>p.life>0);
+  for(const p of confettiParticles){
+    p.vy += .35; p.x += p.vx; p.y += p.vy; p.rot += p.vrot; p.life -= .008;
+    cctx.save();
+    cctx.globalAlpha = Math.max(p.life,0);
+    cctx.translate(p.x,p.y); cctx.rotate(p.rot);
+    cctx.fillStyle = p.color;
+    cctx.fillRect(-p.size/2,-p.size/2,p.size,p.size*.6);
+    cctx.restore();
+  }
+  requestAnimationFrame(tickConfetti);
+}
+tickConfetti();
+function bigParty(){
+  for(let i=0;i<5;i++){
+    setTimeout(()=>burstConfetti(Math.random()*innerWidth, innerHeight*.7, 60), i*180);
+  }
+}
+
+/* ================= toast ================= */
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 1800);
+}
+
+/* ================= hero ================= */
+function initHero(trip){
+  document.getElementById('flight-note').textContent = trip.trip.flight_note;
+
+  const target = new Date(trip.trip.takeoff).getTime();
+  const els = ['cd-days','cd-hours','cd-mins','cd-secs'].map(id=>document.getElementById(id));
+  function tick(){
+    let diff = target - Date.now();
+    if(diff <= 0){
+      document.getElementById('countdown').innerHTML =
+        '<div class="cd-box" style="min-width:auto;padding:14px 26px"><div class="cd-num" style="font-size:1.6rem">המראנו! 🎉🇨🇾 מי לא בבריכה — שיתבייש</div></div>';
+      return;
+    }
+    const d = Math.floor(diff/864e5);
+    const h = Math.floor(diff%864e5/36e5);
+    const m = Math.floor(diff%36e5/6e4);
+    const s = Math.floor(diff%6e4/1e3);
+    [d,h,m,s].forEach((v,i)=>els[i].textContent = String(v).padStart(2,'0'));
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  const statuses = trip.trip.statuses;
+  const line = document.getElementById('status-line');
+  let si = 0;
+  line.textContent = statuses[0];
+  setInterval(()=>{
+    line.classList.add('fade');
+    setTimeout(()=>{
+      si = (si+1) % statuses.length;
+      line.textContent = statuses[si];
+      line.classList.remove('fade');
+    }, 400);
+  }, 3500);
+
+  document.getElementById('hero-title').addEventListener('click', e=>{
+    burstConfetti(e.clientX, e.clientY, 50);
+  });
+}
+
+/* ================= villa ================= */
+function initVilla(trip){
+  const v = trip.villa;
+  document.getElementById('villa-name').textContent = v.name;
+  document.getElementById('villa-address').textContent = v.address;
+  document.getElementById('villa-map').href = v.map_link;
+  document.getElementById('wifi-net').textContent = v.wifi.network;
+  document.getElementById('wifi-pass').textContent = v.wifi.password;
+  document.getElementById('pay-banner').textContent = v.payment_note;
+  document.getElementById('commandments-title').textContent = v.commandments_title;
+  document.getElementById('rejected-title').textContent = v.rejected_villas_title;
+
+  const ol = document.getElementById('commandments-list');
+  v.commandments.forEach(c=>{
+    const li = document.createElement('li');
+    li.textContent = c;
+    ol.appendChild(li);
+  });
+
+  const rj = document.getElementById('rejected-list');
+  v.rejected_villas.forEach(r=>{
+    const div = document.createElement('div');
+    div.className = 'rejected-item';
+    const b = document.createElement('b'); b.textContent = r.name;
+    const span = document.createElement('span'); span.textContent = r.reason;
+    div.append(b, span);
+    rj.appendChild(div);
+  });
+
+  document.getElementById('wifi-copy').addEventListener('click', async ()=>{
+    try{
+      await navigator.clipboard.writeText(v.wifi.password);
+      showToast('הסיסמה הועתקה! 📋 עכשיו אין תירוצים');
+    }catch(e){
+      showToast('לא הצלחתי להעתיק 😅 תצטרכו להקליד');
+    }
+    burstConfetti(innerWidth/2, innerHeight/2, 30);
+  });
+}
+
+/* ================= activities ================= */
+function initActivities(act){
+  document.getElementById('act-title').textContent = act.title;
+  document.getElementById('act-sub').textContent = act.subtitle;
+  const rb = document.getElementById('raviv-btn');
+  rb.textContent = act.raviv_maps_label;
+  rb.href = act.raviv_maps_url;
+
+  const tabs = document.getElementById('act-tabs');
+  const panels = document.getElementById('act-panels');
+  act.categories.forEach((cat, i)=>{
+    const btn = document.createElement('button');
+    btn.className = 'tab-btn' + (i===0 ? ' active' : '');
+    btn.textContent = cat.emoji + ' ' + cat.title;
+    btn.setAttribute('role','tab');
+    btn.addEventListener('click', ()=>{
+      tabs.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      panels.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-'+cat.id).classList.add('active');
+    });
+    tabs.appendChild(btn);
+
+    const panel = document.createElement('div');
+    panel.className = 'tab-panel' + (i===0 ? ' active' : '');
+    panel.id = 'panel-' + cat.id;
+    cat.items.forEach(item=>{
+      const card = document.createElement('div');
+      card.className = 'act-card';
+      const h4 = document.createElement('h4'); h4.textContent = cat.emoji + ' ' + item.name;
+      const p = document.createElement('p'); p.textContent = item.desc;
+      const a = document.createElement('a');
+      a.className = 'map-link'; a.href = item.map; a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = '📍 פתח במפות';
+      card.append(h4, p, a);
+      panel.appendChild(card);
+    });
+    panels.appendChild(panel);
+  });
+}
+
+/* ================= people ================= */
+function initPeople(data){
+  document.getElementById('people-title').textContent = data.title;
+  document.getElementById('people-sub').textContent = data.subtitle;
+  const grid = document.getElementById('people-grid');
+  data.people.forEach(p=>{
+    const card = document.createElement('div');
+    card.className = 'player-card';
+
+    const top = document.createElement('div');
+    top.className = 'player-top';
+
+    const rating = document.createElement('div');
+    rating.className = 'player-rating';
+    rating.innerHTML = p.rating + '<small>OVR</small>';
+
+    const emojiAvatar = document.createElement('div');
+    emojiAvatar.className = 'player-emoji';
+    emojiAvatar.textContent = p.emoji;
+    let avatar = emojiAvatar;
+    if(p.photo){
+      const img = document.createElement('img');
+      img.className = 'player-photo';
+      img.src = p.photo;
+      img.alt = p.name;
+      img.loading = 'lazy';
+      img.onerror = ()=>img.replaceWith(emojiAvatar);
+      avatar = img;
+    }
+
+    const idBox = document.createElement('div');
+    idBox.className = 'player-id';
+    const h3 = document.createElement('h3'); h3.textContent = p.name + ' ' + p.emoji;
+    const role = document.createElement('div'); role.className = 'role'; role.textContent = p.role;
+    idBox.append(h3, role);
+
+    top.append(rating, avatar, idBox);
+
+    const roast = document.createElement('div');
+    roast.className = 'player-roast';
+    roast.textContent = p.roast;
+
+    const stats = document.createElement('div');
+    stats.className = 'player-stats';
+    (p.stats||[]).forEach(s=>{
+      const row = document.createElement('div');
+      row.className = 'stat-row';
+      const label = document.createElement('span'); label.className='stat-label'; label.textContent = s.label;
+      const bar = document.createElement('div'); bar.className = 'stat-bar';
+      const fill = document.createElement('div'); fill.className = 'stat-fill';
+      fill.dataset.value = s.value;
+      bar.appendChild(fill);
+      const num = document.createElement('span'); num.className='stat-num'; num.textContent = s.value;
+      row.append(label, bar, num);
+      stats.appendChild(row);
+    });
+
+    card.append(top, roast, stats);
+    grid.appendChild(card);
+  });
+
+  // animate stat bars when they scroll into view
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){
+        en.target.querySelectorAll('.stat-fill').forEach(f=>f.style.width = f.dataset.value + '%');
+        io.unobserve(en.target);
+      }
+    });
+  }, {threshold:.3});
+  grid.querySelectorAll('.player-card').forEach(c=>io.observe(c));
+}
+
+/* ================= quotes ================= */
+function initQuotes(data){
+  document.getElementById('quotes-title').textContent = data.title;
+  document.getElementById('quotes-sub').textContent = data.subtitle;
+  const chat = document.getElementById('chat');
+  data.quotes.forEach((q,i)=>{
+    const b = document.createElement('div');
+    b.className = 'bubble ' + (q.side === 'right' ? 'right' : 'left');
+    b.style.animationDelay = (i*.06) + 's';
+    const author = document.createElement('div'); author.className='author'; author.textContent = q.author;
+    const text = document.createElement('div'); text.className='text'; text.textContent = q.text;
+    const meta = document.createElement('div'); meta.className='meta'; meta.textContent = '✓✓ ' + (7+i) + ':4' + (i%6);
+    const ctx = document.createElement('div'); ctx.className='context'; ctx.textContent = q.context;
+    b.append(author, text, meta, ctx);
+    chat.appendChild(b);
+  });
+}
+
+/* ================= gallery ================= */
+function initGallery(){
+  const grid = document.getElementById('gallery-grid');
+  const names = [];
+  for(let i=1;i<=12;i++) names.push('photo'+i, String(i));
+  names.push('family','group','villa','mom70','beach','pool');
+  const exts = ['jpg','jpeg','png','webp'];
+  let loaded = 0, pending = 0;
+  const tried = new Set();
+  names.forEach(n=>exts.forEach(ext=>{
+    const src = 'images/' + n + '.' + ext;
+    if(tried.has(src)) return;
+    tried.add(src);
+    pending++;
+    const img = new Image();
+    img.loading = 'lazy';
+    img.alt = 'תמונה מהאלבום המשפחתי';
+    img.onload = ()=>{ grid.appendChild(img); loaded++; done(); };
+    img.onerror = done;
+    img.src = src;
+  }));
+  function done(){
+    pending--;
+    if(pending===0 && loaded===0){
+      document.getElementById('gallery-empty').hidden = false;
+    }
+  }
+}
+
+/* ================= audio ================= */
+function initAudio(){
+  const list = document.getElementById('audio-list');
+  const names = [];
+  for(let i=1;i<=7;i++) names.push('voice'+i, 'message'+i);
+  const exts = ['mp3','ogg','m4a','opus','wav'];
+  let found = 0, pending = 0;
+  names.forEach(n=>exts.forEach(ext=>{
+    pending++;
+    const src = 'audio/' + n + '.' + ext;
+    const audio = document.createElement('audio');
+    audio.preload = 'metadata';
+    audio.controls = true;
+    audio.addEventListener('loadedmetadata', ()=>{
+      const card = document.createElement('div');
+      card.className = 'audio-card';
+      const p = document.createElement('p');
+      p.textContent = 'הודעה קולית מסתורית מהקבוצה 🎤';
+      card.append(p, audio);
+      list.appendChild(card);
+      found++; done();
+    }, {once:true});
+    audio.addEventListener('error', done, {once:true});
+    audio.src = src;
+    function done(){ pending--; if(pending===0 && found===0) document.getElementById('audio-empty').hidden = false; }
+  }));
+}
+
+/* ================= logistics ================= */
+function initLogistics(trip){
+  const tbody = document.getElementById('rides-body');
+  trip.logistics.rides.forEach(r=>{
+    const tr = document.createElement('tr');
+    [r.who, r.how, r.note].forEach(txt=>{
+      const td = document.createElement('td');
+      td.textContent = txt;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+  const grid = document.getElementById('logi-grid');
+  trip.logistics.items.forEach(item=>{
+    const card = document.createElement('div');
+    card.className = 'logi-card';
+    const h4 = document.createElement('h4'); h4.textContent = item.emoji + ' ' + item.title;
+    const p = document.createElement('p'); p.textContent = item.text;
+    card.append(h4, p);
+    grid.appendChild(card);
+  });
+}
+
+/* ================= packing ================= */
+function initPacking(trip){
+  document.getElementById('packing-note').textContent = trip.packing_list.note;
+  const items = trip.packing_list.items;
+  const listEl = document.getElementById('pack-list');
+  const fill = document.getElementById('pack-fill');
+  const label = document.getElementById('pack-label');
+
+  let memoryState = {};
+  const store = {
+    get(){ try{ return JSON.parse(localStorage.getItem('cyprus-packing')||'{}'); }catch(e){ return memoryState; } },
+    set(s){ memoryState = s; try{ localStorage.setItem('cyprus-packing', JSON.stringify(s)); }catch(e){} }
+  };
+  const state = store.get();
+
+  function updateProgress(){
+    const total = items.length;
+    const done = items.filter((_,i)=>state[i]).length;
+    fill.style.width = (done/total*100) + '%';
+    label.textContent = done === total
+      ? 'הכל ארוז! 🎉 מי שסימן בלי לארוז — שאלוהים יעזור לו'
+      : `ארוזים ${done} מתוך ${total} 🧳`;
+    if(done === total) bigParty();
+  }
+
+  items.forEach((item, i)=>{
+    const row = document.createElement('label');
+    row.className = 'pack-item' + (state[i] ? ' done' : '');
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = !!state[i];
+    const span = document.createElement('span');
+    span.className = 'pack-text';
+    span.textContent = item;
+    cb.addEventListener('change', ()=>{
+      state[i] = cb.checked;
+      store.set(state);
+      row.classList.toggle('done', cb.checked);
+      if(cb.checked) burstConfetti(innerWidth/2, innerHeight*.7, 12);
+      updateProgress();
+    });
+    row.append(cb, span);
+    listEl.appendChild(row);
+  });
+  updateProgress();
+}
+
+/* ================= footer ================= */
+function initFooter(trip){
+  document.getElementById('footer-credit').textContent = trip.footer.credit;
+  const btn = document.getElementById('party-btn');
+  btn.textContent = trip.footer.button;
+  btn.addEventListener('click', ()=>{
+    bigParty();
+    showToast('יאללה קפריסין!!! 🇨🇾🎉');
+  });
+}
+
+/* ================= boot ================= */
+(async function(){
+  const [trip, people, quotes, activities] = await Promise.all([
+    loadData('trip-data','fb-trip'),
+    loadData('people','fb-people'),
+    loadData('quotes','fb-quotes'),
+    loadData('activities','fb-activities')
+  ]);
+  initHero(trip);
+  initVilla(trip);
+  initActivities(activities);
+  initPeople(people);
+  initQuotes(quotes);
+  initGallery();
+  initAudio();
+  initLogistics(trip);
+  initPacking(trip);
+  initFooter(trip);
+})();
+</script>
+</body>
+</html>

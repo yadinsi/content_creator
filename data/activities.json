@@ -1,0 +1,63 @@
+{
+  "title": "מה עושים בקפריסין 🤸",
+  "subtitle": "נבחר בקפידה על ידי רביב (וה-47 סיכות שלו)",
+  "raviv_maps_url": "https://maps.google.com/?q=Protaras+Cyprus+attractions",
+  "raviv_maps_label": "🗺️ הרשימה המלאה של רביב ב-Google Maps",
+  "categories": [
+    {
+      "id": "nature",
+      "title": "טבע",
+      "emoji": "🌿",
+      "items": [
+        { "name": "קייפ גרקו", "desc": "שמורת טבע עם צוקים ונוף שגורם לכולם להגיד \"וואו\" ואז לריב על תמונה", "map": "https://maps.google.com/?q=Cape+Greco+National+Park" },
+        { "name": "מערות הים באיה נאפה", "desc": "מערות מהממות. אבא, לא חייבים לרדת עד למטה.", "map": "https://maps.google.com/?q=Sea+Caves+Ayia+Napa" },
+        { "name": "גשר האוהבים", "desc": "קשת סלע בים. נקודת התמונה הרשמית של הטיול 📸", "map": "https://maps.google.com/?q=Love+Bridge+Ayia+Napa" },
+        { "name": "הלגונה הכחולה", "desc": "שייט ללגונה עם מים בצבע שלא קיים בטבע. להביא קרם הגנה, ידין.", "map": "https://maps.google.com/?q=Blue+Lagoon+Cape+Greco" }
+      ]
+    },
+    {
+      "id": "beaches",
+      "title": "חופים",
+      "emoji": "🏖️",
+      "items": [
+        { "name": "פיג טרי ביי", "desc": "החוף הכי מפורסם בפרוטארס. מים שקופים, חול לבן, ומקום לשלוח לאמא תמונות ממנו", "map": "https://maps.google.com/?q=Fig+Tree+Bay+Protaras" },
+        { "name": "קונוס ביי", "desc": "מפרץ קטן ושקט. שקט. נועה, בלי משרוקית.", "map": "https://maps.google.com/?q=Konnos+Bay" },
+        { "name": "ניסי ביץ'", "desc": "החוף התוסס של איה נאפה. מוזיקה, אקשן, וצעירים שגורמים לנו להרגיש בני 70 (מזל טוב אמא!)", "map": "https://maps.google.com/?q=Nissi+Beach+Ayia+Napa" },
+        { "name": "חוף פרוטארס המרכזי", "desc": "5 דקות מהוילה. הבחירה של מי שמתעורר ב-11:00 (מעוז)", "map": "https://maps.google.com/?q=Protaras+Beach" }
+      ]
+    },
+    {
+      "id": "experiences",
+      "title": "חוויות",
+      "emoji": "🎢",
+      "items": [
+        { "name": "שייט שקיעה מפרוטארס", "desc": "שייט ערב עם שקיעה. רומנטי לאמא ואבא, אינסטגרם לכל השאר", "map": "https://maps.google.com/?q=Protaras+harbour+boat+trips" },
+        { "name": "ווטרוורלד איה נאפה", "desc": "פארק מים ענק בסגנון יווני. אלעד כבר בחר מגלשות. יש לו טבלה.", "map": "https://maps.google.com/?q=WaterWorld+Waterpark+Ayia+Napa" },
+        { "name": "טיילת פרוטארס בערב", "desc": "גלידה, חנויות, ואוויר ים. הליכה קלה — אושר על ידי ועדת הברכיים של אבא", "map": "https://maps.google.com/?q=Protaras+promenade" },
+        { "name": "מנזר איה נאפה", "desc": "קצת תרבות בין בריכה לבריכה. חינם! (אבא כבר אישר)", "map": "https://maps.google.com/?q=Ayia+Napa+Monastery" }
+      ]
+    },
+    {
+      "id": "restaurants",
+      "title": "מסעדות",
+      "emoji": "🍽️",
+      "items": [
+        { "name": "טברנה יוונית בפרוטארס", "desc": "מזה (מנות קטנות בלי סוף) לכבוד יום ההולדת. אמא לא נוגעת בארנק — ראו סעיף \"מי משלם\"", "map": "https://maps.google.com/?q=greek+tavern+Protaras" },
+        { "name": "מסעדות דגים בנמל", "desc": "דג טרי מול הים. רביב כבר קרא 200 ביקורות וסימן שתיים", "map": "https://maps.google.com/?q=fish+restaurant+Protaras+harbour" },
+        { "name": "האלומי בכל מקום", "desc": "הגבינה הלאומית של קפריסין. חובה לפחות פעם ביום. זה החוק.", "map": "https://maps.google.com/?q=restaurants+Protaras" },
+        { "name": "בראנץ' על הטיילת", "desc": "לבוקר שאחרי ערב היומולדת. יהיה צורך.", "map": "https://maps.google.com/?q=breakfast+brunch+Protaras" }
+      ]
+    },
+    {
+      "id": "supermarkets",
+      "title": "סופרמרקטים",
+      "emoji": "🛒",
+      "items": [
+        { "name": "Lidl פרלימני", "desc": "הקניה הגדולה של תחילת השבוע. רביב הכין רשימה. כמובן שרביב הכין רשימה.", "map": "https://maps.google.com/?q=Lidl+Paralimni" },
+        { "name": "Metro Supermarket", "desc": "הכי קרוב לוילה. להשלמות של \"שכחנו חלב\" (כל יום)", "map": "https://maps.google.com/?q=Metro+supermarket+Protaras" },
+        { "name": "Papantoniou", "desc": "רשת מקומית טובה. הגיבוי של רביב למקרה שהראשון מאכזב", "map": "https://maps.google.com/?q=Papantoniou+supermarket+Paralimni" },
+        { "name": "קיוסק החוף", "desc": "ארטיקים במחירי יוקרה. אבא ישלם וגם יעיר על זה.", "map": "https://maps.google.com/?q=Protaras+beach+kiosk" }
+      ]
+    }
+  ]
+}
