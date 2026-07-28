@@ -1,2 +1,8 @@
 .last-raw-output.txt
 .last-raw-output.txt.stderr
+.last-sent
+logs/
+node_modules/
+# The root .gitignore excludes .env everywhere; this one holds no secrets
+# (just the target group id), so keep it tracked for easy setup.
+!.env
