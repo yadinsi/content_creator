@@ -86,9 +86,14 @@ try:
 except (ValueError, AssertionError, TypeError):
     sys.exit(f"ERROR: invalid score: {data['score']!r}")
 
+# Opener tracking: the prompt must not reuse last week's opener, so remember
+# this week's. Fall back to the message's first line if the model omitted it.
+opener = str(data.get("opener", "")).strip() or message.split("\n", 1)[0].strip()
+
 memory = json.load(open(memory_path, encoding="utf-8"))
 episode = memory.get("episode", 0) + 1
 memory["episode"] = episode
+memory["last_opener"] = opener
 memory.setdefault("history", []).append({
     "episode": episode,
     "date": today,

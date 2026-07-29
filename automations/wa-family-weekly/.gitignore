@@ -6,3 +6,4 @@ node_modules/
 # The root .gitignore excludes .env everywhere; this one holds no secrets
 # (just the target group id), so keep it tracked for easy setup.
 !.env
+message.txt

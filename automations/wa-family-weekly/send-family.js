@@ -171,6 +171,11 @@ const { Client, LocalAuth } = loadWweb();
 
 const client = new Client({
   authStrategy: new LocalAuth({ clientId, dataPath: AUTH_DIR }),
+  // Share wa-morning's WA Web version cache. The default LocalWebCache path is
+  // relative to cwd, so without this a run from this directory would fetch a
+  // fresh (possibly broken) WA Web build instead of the one wa-morning has
+  // already proven to work.
+  webVersionCache: { type: 'local', path: path.join(WA_MORNING_DIR, '.wwebjs_cache') },
   puppeteer: {
     headless: true,
     args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
